@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - StudyEasy Help Centre</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>StudyEasy Help Centre</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="faq.html">All FAQs</a>
+            <a href="popular.html">Popular Questions</a>
+            <a href="topics.html">Questions by Visitor</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Contact and Support</h2>
+        <p>If your question is not answered in our help centre, you can contact us:</p>
+        <ul>
+            <li><b>Email:</b> support@studyeasy.com</li>
+            <li><b>Phone:</b> +91 98765 43210</li>
+            <li><b>Timing:</b> Monday to Saturday, 9 AM to 6 PM</li>
+            <li><b>Address:</b> 12 Rajpur Road, Dehradun, Uttarakhand</li>
+        </ul>
+
+        <h2>Ask a New Question</h2>
+
+        <form onsubmit="return checkForm()">
+            <label for="name">Your Name</label>
+            <input type="text" id="name">
+
+            <label for="email">Your Email</label>
+            <input type="text" id="email">
+
+            <label for="category">Category</label>
+            <select id="category">
+                <option value="">-- Select --</option>
+                <option value="account">Account</option>
+                <option value="courses">Courses</option>
+                <option value="payments">Payments</option>
+                <option value="technical">Technical</option>
+            </select>
+
+            <label for="question">Your Question</label>
+            <textarea id="question" rows="4"></textarea>
+
+            <br><br>
+            <button type="submit">Submit Question</button>
+        </form>
+
+        
+        <p id="message"></p>
+
+        <p><a href="index.html">&larr; Back to Help Centre Home</a></p>
+    </main>
+
+    <footer>
+        <p>This information is provided by StudyEasy Learning Pvt. Ltd. &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

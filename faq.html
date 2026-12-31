@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All FAQs - StudyEasy Help Centre</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>StudyEasy Help Centre</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="faq.html">All FAQs</a>
+            <a href="popular.html">Popular Questions</a>
+            <a href="topics.html">Questions by Visitor</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Frequently Asked Questions</h2>
+        <p>Click on a question to see its answer. Click again to hide it.</p>
+
+        
+        <input type="text" id="searchBox" placeholder="Type a word to search, e.g. password" onkeyup="searchFAQ()">
+
+        
+        <p><b>Choose a category:</b></p>
+        <button onclick="showCategory('all')">All</button>
+        <button onclick="showCategory('account')">Account</button>
+        <button onclick="showCategory('courses')">Courses</button>
+        <button onclick="showCategory('payments')">Payments</button>
+        <button onclick="showCategory('technical')">Technical</button>
+
+        
+        <details class="faq-item account">
+            <summary>How do I create an account?</summary>
+            <p>Click the "Sign Up" button on our website, fill in your name, email and password, and click "Create Account".</p>
+            <p class="updated">Last updated: 10 November 2026</p>
+        </details>
+
+        <details class="faq-item account">
+            <summary>I forgot my password. What should I do?</summary>
+            <p>Click "Forgot Password" on the login page. We will send a reset link to your email.</p>
+            <p class="updated">Last updated: 15 November 2026</p>
+        </details>
+
+    
+        <details class="faq-item courses">
+            <summary>How do I join a course?</summary>
+            <p>Open the course page and click the "Enroll Now" button. The course will appear in "My Courses".</p>
+            <p class="updated">Last updated: 5 November 2026</p>
+        </details>
+
+        <details class="faq-item courses">
+            <summary>Will I get a certificate?</summary>
+            <p>Yes. When you finish all lessons and the final test, you can download your certificate.</p>
+            <p class="updated">Last updated: 1 November 2026</p>
+        </details>
+
+        
+        <details class="faq-item payments">
+            <summary>Which payment methods do you accept?</summary>
+            <p>We accept UPI, debit cards, credit cards and net banking.</p>
+            <p class="updated">Last updated: 12 November 2026</p>
+        </details>
+
+        <details class="faq-item payments">
+            <summary>Can I get a refund?</summary>
+            <p>Yes, you can ask for a refund within 7 days of buying a course.</p>
+            <p class="updated">Last updated: 20 November 2026</p>
+        </details>
+
+        
+        <details class="faq-item technical">
+            <summary>Videos are not playing. What should I do?</summary>
+            <p>Check your internet connection, refresh the page, or try another browser like Chrome.</p>
+            <p class="updated">Last updated: 18 November 2026</p>
+        </details>
+
+        <details class="faq-item technical">
+            <summary>Can I use StudyEasy on my mobile phone?</summary>
+            <p>Yes. Our website works on mobile phones, tablets and computers.</p>
+            <p class="updated">Last updated: 8 November 2026</p>
+        </details>
+
+        <p>Can't find your question? <a href="contact.html">Contact us here</a>.</p>
+        <p><a href="index.html">&larr; Back to Help Centre Home</a></p>
+    </main>
+
+    <footer>
+        <p>This information is provided by StudyEasy Learning Pvt. Ltd. &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
